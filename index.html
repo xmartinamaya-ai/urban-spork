@@ -10,8 +10,8 @@
     <header class="topbar">
       <h1>Criteri de Joc · Mini app de redacció</h1>
       <p>
-        Organitza apunts futbolístics, redacta documents i exporta en format
-        Markdown.
+        Organitza apunts futbolístics, redacta documents i visualitza una maqueta
+        neta abans d'exportar.
       </p>
     </header>
 
@@ -60,8 +60,16 @@
       </section>
 
       <section class="panel preview-panel">
-        <h2>Vista prèvia</h2>
-        <article id="preview" class="preview"></article>
+        <div class="preview-head">
+          <h2>Visualització</h2>
+          <div class="toggle-group">
+            <button id="showVisual" class="toggle active">Maquetat</button>
+            <button id="showMarkdown" class="toggle">Markdown</button>
+          </div>
+        </div>
+
+        <article id="visualPreview" class="visual-preview"></article>
+        <article id="preview" class="preview hidden"></article>
       </section>
     </main>
 

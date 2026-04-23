@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Visualització de la mini app Criteri de Joc">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <text x="40" y="52" fill="#e5e7eb" font-size="30" font-family="Inter,Arial">Criteri de Joc · Mini app de redacció</text>
+  <text x="40" y="82" fill="#9ca3af" font-size="18" font-family="Inter,Arial">Visualització de maquetat i redacció per biblioteca de coneixement futbolístic</text>
+
+  <rect x="36" y="110" rx="12" ry="12" width="390" height="570" fill="#111827" stroke="#374151"/>
+  <text x="56" y="146" fill="#e5e7eb" font-size="22" font-family="Inter,Arial">Configuració</text>
+  <rect x="56" y="168" width="350" height="42" rx="8" fill="#0b1220" stroke="#374151"/>
+  <rect x="56" y="224" width="350" height="42" rx="8" fill="#0b1220" stroke="#374151"/>
+  <rect x="56" y="280" width="350" height="42" rx="8" fill="#0b1220" stroke="#374151"/>
+  <rect x="56" y="336" width="350" height="86" rx="8" fill="#0b1220" stroke="#374151"/>
+  <rect x="56" y="440" width="170" height="44" rx="8" fill="#22c55e"/>
+  <rect x="236" y="440" width="170" height="44" rx="8" fill="#1f2937"/>
+
+  <rect x="444" y="110" rx="12" ry="12" width="390" height="570" fill="#111827" stroke="#374151"/>
+  <text x="464" y="146" fill="#e5e7eb" font-size="22" font-family="Inter,Arial">Editor Markdown</text>
+  <rect x="464" y="168" width="350" height="450" rx="8" fill="#0b1220" stroke="#374151"/>
+  <rect x="464" y="636" width="170" height="44" rx="8" fill="#22c55e"/>
+  <rect x="644" y="636" width="170" height="44" rx="8" fill="#1f2937"/>
+
+  <rect x="852" y="110" rx="12" ry="12" width="392" height="570" fill="#111827" stroke="#374151"/>
+  <text x="872" y="146" fill="#e5e7eb" font-size="22" font-family="Inter,Arial">Visualització · Maquetat</text>
+  <rect x="872" y="168" width="352" height="492" rx="8" fill="#0b1220" stroke="#374151"/>
+  <rect x="892" y="190" width="312" height="90" rx="8" fill="#0a101d" stroke="#1f2937"/>
+  <rect x="892" y="300" width="312" height="95" rx="8" fill="#0a101d" stroke="#14532d"/>
+  <rect x="892" y="410" width="312" height="95" rx="8" fill="#0a101d" stroke="#14532d"/>
+  <rect x="892" y="520" width="312" height="95" rx="8" fill="#0a101d" stroke="#14532d"/>
+</svg>
