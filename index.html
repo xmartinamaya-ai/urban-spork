@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Criteri de Joc · Mini Editor</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Criteri de Joc · Mini app de redacció</h1>
+      <p>
+        Organitza apunts futbolístics, redacta documents i exporta en format
+        Markdown.
+      </p>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>Configuració del document</h2>
+        <label>
+          Títol
+          <input id="docTitle" type="text" placeholder="Ex: Pressió alta després de pèrdua" />
+        </label>
+
+        <label>
+          Tipus de document
+          <select id="docType">
+            <option value="Informe tàctic">Informe tàctic</option>
+            <option value="Sessió d'entrenament">Sessió d'entrenament</option>
+            <option value="Anàlisi de partit">Anàlisi de partit</option>
+            <option value="Article de coneixement">Article de coneixement</option>
+          </select>
+        </label>
+
+        <label>
+          Etiquetes (separades per comes)
+          <input id="docTags" type="text" placeholder="pressió, transició, defensa" />
+        </label>
+
+        <label>
+          Objectiu principal
+          <textarea id="docObjective" rows="3" placeholder="Què vols transmetre o aconseguir amb aquest document?"></textarea>
+        </label>
+
+        <div class="btn-row">
+          <button id="applyTemplate">Aplicar plantilla</button>
+          <button id="clearAll" class="secondary">Netejar</button>
+        </div>
+      </section>
+
+      <section class="panel editor-panel">
+        <h2>Editor Markdown</h2>
+        <textarea id="editor" rows="18" placeholder="# Comença a escriure aquí..."></textarea>
+
+        <div class="btn-row">
+          <button id="downloadMd">Descarregar .md</button>
+          <button id="copyMd" class="secondary">Copiar al porta-retalls</button>
+        </div>
+      </section>
+
+      <section class="panel preview-panel">
+        <h2>Vista prèvia</h2>
+        <article id="preview" class="preview"></article>
+      </section>
+    </main>
+
+    <footer>
+      <small>
+        Fet per donar suport a la teva biblioteca de coneixement futbolístic.
+      </small>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
